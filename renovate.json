@@ -7,6 +7,11 @@
             "matchDepTypes": ["devDependencies"],
             "matchUpdateTypes": ["minor", "patch"],
             "groupName": "dev dependencies"
+        },
+        {
+            "description": "Types of the oldest supported Node.js (engines >=22): APIs that only newer versions have are not offered.",
+            "matchPackageNames": ["@types/node"],
+            "allowedVersions": "<23"
         }
     ]
 }
