@@ -36,7 +36,7 @@ class Arylic extends utils.Adapter {
 
     async onReady() {
         await this.setState('info.connection', false, true);
-        this.pollMs = Math.max(10, Number(this.config.pollInterval) || 60) * 1000;
+        this.pollMs = Math.min(3600, Math.max(10, Number(this.config.pollInterval) || 60)) * 1000;
 
         for (const entry of this.config.devices || []) {
             if (!entry.host) {
@@ -183,7 +183,10 @@ class Arylic extends utils.Adapter {
      * @returns {string} usable as an object id segment
      */
     toId(text) {
-        return String(text).toLowerCase().replace(this.FORBIDDEN_CHARS, '_').replace(/[.\s]/g, '_');
+        return String(text)
+            .toLowerCase()
+            .replace(/[äöüß]/g, c => ({ ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' })[c])
+            .replace(/[^a-z0-9_-]/g, '_');
     }
 
     /**

@@ -6,7 +6,7 @@
 [![Downloads](https://img.shields.io/npm/dm/iobroker.arylic.svg)](https://www.npmjs.com/package/iobroker.arylic)
 ![Test and Release](https://github.com/schnti/ioBroker.arylic/workflows/Test%20and%20Release/badge.svg)
 
-Controls Arylic amplifiers over the network — the settings that neither AirPlay nor the web interface
+Controls [Arylic](https://www.arylic.com/) amplifiers over the network — the settings that neither AirPlay nor the web interface
 offer: a maximum volume, tone, input, LEDs, standby.
 
 Playback stays with AirPlay, DLNA or Music Assistant. This adapter does not play anything.
@@ -100,6 +100,14 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Timo Schneider) Ethernet and Wi-Fi states use the role `indicator.reachable` instead of `indicator.connected`
+- (Timo Schneider) device ids from configured names contain only `a-z`, `0-9`, `_` and `-`; umlauts become `ae`, `oe`, `ue`, `ss`
+- (Timo Schneider) poll interval is capped at 3600 s in the adapter as well
+- (Timo Schneider) connecting to an unreachable device gives up after 10 s
+- (Timo Schneider) README links to the manufacturer
+
 ### 0.1.2 (2026-10-14)
 
 - (Timo Schneider) maximum volume uses the role `level` instead of the unknown `level.volume.max`
