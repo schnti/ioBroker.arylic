@@ -1,0 +1,7 @@
+chore: release v0.1.3
+
+- (Timo Schneider) Ethernet and Wi-Fi states use the role `indicator.reachable` instead of `indicator.connected`
+- (Timo Schneider) device ids from configured names contain only `a-z`, `0-9`, `_` and `-`; umlauts become `ae`, `oe`, `ue`, `ss`
+- (Timo Schneider) poll interval is capped at 3600 s in the adapter as well
+- (Timo Schneider) connecting to an unreachable device gives up after 10 s
+- (Timo Schneider) README links to the manufacturer
