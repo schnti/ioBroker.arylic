@@ -100,7 +100,7 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.4 (2026-12-11)
 
 - (Timo Schneider) integration tests run against js-controller 8
 

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "arylic",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "news": {
+      "0.1.4": {
+        "en": "integration tests run against js-controller 8",
+        "de": "Integrationstests mit JS-Controller 8",
+        "ru": "интеграционные тесты, выполняемые на js-controller 8",
+        "pt": "testes de integração com js-controller 8",
+        "nl": "integratietests uitgevoerd tegen js-controller 8",
+        "fr": "tests d'intégration avec JS-Controller 8",
+        "it": "test di integrazione con js-controller 8",
+        "es": "pruebas de integración con js-controller 8",
+        "pl": "testy integracyjne prowadzone z kontrolerem js 8",
+        "uk": "інтеграційні тести виконуються проти js-контролера 8",
+        "zh-cn": "在 js-controller 8 上运行集成测试"
+      },
       "0.1.3": {
         "en": "Ethernet and Wi-Fi states use the role `indicator.reachable` instead of `indicator.connected`\ndevice ids from configured names contain only `a-z`, `0-9`, `_` and `-`; umlauts become `ae`, `oe`, `ue`, `ss`\npoll interval is capped at 3600 s in the adapter as well\nconnecting to an unreachable device gives up after 10 s\nREADME links to the manufacturer",
         "de": "Ethernet und WLAN verwenden die Rolle `indicator.reachable` statt `indicator.connected`\nGeräte-IDs aus konfigurierten Namen enthalten nur `a-z`, `0-9`, `_` und `-`; Umlaute werden zu `ae`, `oe`, `ue`, `ss`\nDas Abfrageintervall ist auch im Adapter auf 3600 s begrenzt\nEin unerreichbares Gerät gibt nach 10 s auf\nREADME-Links zum Hersteller",
