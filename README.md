@@ -16,12 +16,11 @@ Playback stays with AirPlay, DLNA or Music Assistant. This adapter does not play
 | Device | Status |
 | --- | --- |
 | Arylic LA50 | tested |
-| Up2Stream Mini/Pro/Amp V3 and other LinkPlay-based devices | not supported yet — see below |
+| Up2Stream Mini/Pro/Amp V3, S10+ and other LinkPlay-based devices | use [ioBroker.wiim](https://github.com/KaiIOB/ioBroker.wiim) |
 
-The LA50 forwards plain text on TCP port 2018 to its amplifier chip, in the format of the
-[Arylic UART API](https://developer.arylic.com/uartapi/). The LinkPlay-based Up2Stream boards accept
-the same commands, but wrapped (`MCU+PAS+RAKOIT:…&`) in their TCP API. The adapter is built so that
-this can be added as a second transport — if you own such a device and can test, please open an issue.
+The LA50 has no HTTP API; it forwards plain text on TCP port 2018 to its amplifier chip, in the format
+of the [Arylic UART API](https://developer.arylic.com/uartapi/). Devices with the LinkPlay HTTP API are
+covered by ioBroker.wiim.
 
 ## Requirements
 
@@ -100,6 +99,10 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+
+- (Timo Schneider) README points LinkPlay devices to ioBroker.wiim
+
 ### 0.1.4 (2026-12-11)
 
 - (Timo Schneider) integration tests run against js-controller 8
