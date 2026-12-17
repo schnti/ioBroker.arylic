@@ -100,7 +100,7 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.5 (2026-12-17)
 
 - (Timo Schneider) new state `info.unreachable` with the role `indicator.maintenance.unreach`
 - (Timo Schneider) `info.model` and `info.serial` use the roles `info.model` and `info.serial`
