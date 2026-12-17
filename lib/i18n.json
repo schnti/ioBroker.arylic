@@ -461,6 +461,17 @@
         "uk": "Високі частоти",
         "zh-cn": "高音"
     },
+    "Unreachable": {
+        "ru": "Недоступно",
+        "pt": "Inacessível",
+        "nl": "Onbereikbaar",
+        "fr": "Injoignable",
+        "it": "Non raggiungibile",
+        "es": "Inaccesible",
+        "pl": "Nieosiągalne",
+        "uk": "Недоступно",
+        "zh-cn": "无法访问"
+    },
     "Virtual bass": {
         "ru": "Виртуальный бас",
         "pt": "Graves virtuais",

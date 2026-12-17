@@ -70,6 +70,7 @@ Per device, below `arylic.0.<serial>`:
 | `settings.fixedVolume` | `VOF` | yes | fixed output level, 0 = off |
 | `settings.standbyOnPower` | `SOP` | yes | start in standby after power-up |
 | `info.connected` | | no | TCP connection to the device |
+| `info.unreachable` | | no | inverse of `info.connected` |
 | `info.ip` | `IPA` | no | |
 | `info.ethernet`, `info.wifi` | `ETH`, `WIF` | no | wired / wireless connection |
 | `info.multiroomChannel`, `info.multiroomMode` | `CHN`, `MRM` | no | |
@@ -101,14 +102,15 @@ every power cut.
 -->
 ### **WORK IN PROGRESS**
 
+- (Timo Schneider) new state `info.unreachable` with the role `indicator.maintenance.unreach`
+- (Timo Schneider) `info.model` and `info.serial` use the roles `info.model` and `info.serial`
+- (Timo Schneider) outdated states with custom settings (history, InfluxDB, …) are kept and reported in the log instead of deleted
+- (Timo Schneider) the next poll starts one poll interval after the previous one is through, so slow rounds never overlap
 - (Timo Schneider) README points LinkPlay devices to ioBroker.wiim
 
 ### 0.1.4 (2026-12-11)
 
 - (Timo Schneider) integration tests run against js-controller 8
-
-### 0.1.3 (2026-12-11)
-
 - (Timo Schneider) Ethernet and Wi-Fi states use the role `indicator.reachable` instead of `indicator.connected`
 - (Timo Schneider) device ids from configured names contain only `a-z`, `0-9`, `_` and `-`; umlauts become `ae`, `oe`, `ue`, `ss`
 - (Timo Schneider) poll interval is capped at 3600 s in the adapter as well

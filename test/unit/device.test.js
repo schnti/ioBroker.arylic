@@ -206,6 +206,55 @@ describe('ArylicDevice queue', () => {
         assert.deepStrictEqual(adapter.objects['kueche.source'].common.states, { NET: 'NET', BT: 'BT' });
     });
 
+    it('plans the next poll only after the queue has drained', () => {
+        const { adapter, device, sent } = deviceWithTransport();
+        device.poll();
+        const reads = sent.length;
+        assert.strictEqual(device.pollTimer, null);
+        while (adapter.timers.length && !device.pollTimer) {
+            device.handle('NET:1');
+            adapter.timers.shift()();
+        }
+        assert.ok(sent.length > reads, 'polled values were read');
+        assert.strictEqual(device.queue.size, 0);
+        assert.strictEqual(adapter.timers.length, 1, 'exactly one poll planned');
+        const before = sent.length;
+        adapter.timers.shift()();
+        assert.strictEqual(sent.length, before + 1, 'next poll starts');
+    });
+
+    it('stops planning polls on reset', () => {
+        const { adapter, device } = deviceWithTransport();
+        device.poll();
+        device.reset();
+        assert.strictEqual(adapter.timers.length, 0);
+        assert.strictEqual(device.pollDue, false);
+    });
+
+    it('sets unreachable inverted to connected', () => {
+        const { adapter, device } = deviceWithTransport();
+        device.setConnected(true);
+        assert.strictEqual(adapter.states['kueche.info.connected'].val, true);
+        assert.strictEqual(adapter.states['kueche.info.unreachable'].val, false);
+        device.setConnected(false);
+        assert.strictEqual(adapter.states['kueche.info.unreachable'].val, true);
+    });
+
+    it('removes outdated states but keeps those with custom settings', async () => {
+        const { adapter, device } = deviceWithTransport();
+        adapter.namespace = 'arylic.0';
+        const deleted = [];
+        adapter.getForeignObjectsAsync = async () => ({
+            'arylic.0.kueche.volume': { common: {} },
+            'arylic.0.kueche.old': { common: {} },
+            'arylic.0.kueche.logged': { common: { custom: { 'influxdb.0': { enabled: true } } } },
+            'arylic.0.kueche.emptyCustom': { common: { custom: {} } },
+        });
+        adapter.delObjectAsync = async id => deleted.push(id);
+        await device.removeLeftovers();
+        assert.deepStrictEqual(deleted, ['kueche.old', 'kueche.emptyCustom']);
+    });
+
     it('takes its display name from the device', () => {
         const { adapter, device } = deviceWithTransport();
         device.handle('NAM:4BC3BC636865');
