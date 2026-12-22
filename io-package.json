@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "arylic",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "news": {
+      "0.1.6": {
+        "en": "`info.ethernet` and `info.wifi` use the role `indicator`, so a device on only one of the two networks no longer counts as unreachable",
+        "de": "`info.ethernet` und `info.wifi` haben die Rolle `indicator`, damit ein Gerät in nur einem der beiden Netze nicht mehr als nicht erreichbar gilt",
+        "ru": "`info.ethernet` и `info.wifi` используют роль «индикатор», поэтому устройство только в одной из двух сетей больше не считается недоступным",
+        "pt": "`info.ethernet` e `info.wifi` usam a função `indicator`, então um dispositivo em uma das duas redes não é mais inacessível",
+        "nl": "`info.ethernet` en `info.wifi` gebruiken de rol `indicator`, zodat een apparaat op slechts één van de twee netwerken niet langer als onbereikbaar wordt beschouwd",
+        "fr": "`info.ethernet` et `info.wifi` utilisent le rôle « indicateur », donc un appareil sur un seul des deux réseaux n'est plus injoignable",
+        "it": "`info.ethernet` e `info.wifi` usano il ruolo `indicator`, così un dispositivo su una delle due reti non è più irraggiungibile",
+        "es": "`info.ethernet` e `info.wifi` usan el rol «indicador», por lo que un dispositivo en una de las dos redes ya no cuenta como inalcanzable",
+        "pl": "`info.ethernet` i `info.wifi` używają roli `wskaźnika`, więc urządzenie tylko w jednej z dwóch sieci nie liczy się już jako nieosiągalne",
+        "uk": "`info.ethernet` і `info.wifi` використовують роль `indicator`, тому пристрій лише в одній із двох мереж більше не вважається недосяжним",
+        "zh-cn": "“info.ethernet” 和 “info.wifi” 使用角色 “指标”，因此只有两个网络中一个网络上的设备不再算作无法访问"
+      },
       "0.1.5": {
         "en": "new state `info.unreachable` with the role `indicator.maintenance.unreach`\n`info.model` and `info.serial` use the roles `info.model` and `info.serial`\noutdated states with custom settings (history, InfluxDB, …) are kept and reported in the log instead of deleted\nthe next poll starts one poll interval after the previous one is through, so slow rounds never overlap\nREADME points LinkPlay devices to ioBroker.wiim",
         "de": "neuer Status `info.unreachable` mit der Rolle `indicator.maintenance.unreach`\n„info.model“ und „info.serial“ verwenden die Rollen „info.model“ und „info.serial“\nVeraltete Status mit eigenen Einstellungen (Verlauf, InfluxDB,...) werden im Log gespeichert statt gelöscht\nDie nächste Umfrage beginnt ein Abfrageintervall nach der letzten, sodass sich langsame Runden nie überschneiden\nREADME verweist LinkPlay-Geräte auf ioBroker.wiim",
@@ -80,19 +93,6 @@
         "pl": "opublikowane za pośrednictwem GitHub Actions (zaufane publikowanie npm)",
         "uk": "опубліковано через дії GitHub (довірена публікація npm)",
         "zh-cn": "通过 GitHub Actions（npm 信任发布）发布"
-      },
-      "0.0.1": {
-        "en": "initial release",
-        "de": "Erstveröffentlichung",
-        "ru": "первоначальный выпуск",
-        "pt": "lançamento inicial",
-        "nl": "eerste release",
-        "fr": "version initiale",
-        "it": "prima versione",
-        "es": "versión inicial",
-        "pl": "pierwsze wydanie",
-        "uk": "початковий випуск",
-        "zh-cn": "首次发布"
       }
     },
     "titleLang": {

@@ -100,7 +100,7 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.6 (2026-12-22)
 
 - (Timo Schneider) `info.ethernet` and `info.wifi` use the role `indicator`, so a device on only one of the two networks no longer counts as unreachable
 
