@@ -116,6 +116,17 @@ describe('ArylicDevice queue', () => {
         assert.deepStrictEqual(adapter.states['kueche.volume'], { val: 10, ack: true });
     });
 
+    it('confirms a command that changed the value only once', () => {
+        const { adapter, device } = deviceWithTransport();
+        device.handle('VOL:10');
+        device.write('volume', 30);
+        device.handle('VOL:30');
+        assert.deepStrictEqual(adapter.states['kueche.volume'], { val: 30, ack: true });
+        adapter.states['kueche.volume'].ack = 'marker';
+        device.handle('VOL:30');
+        assert.strictEqual(adapter.states['kueche.volume'].ack, 'marker');
+    });
+
     it('ignores writes to read-only states', () => {
         const { device, sent } = deviceWithTransport();
         device.write('playing', true);
