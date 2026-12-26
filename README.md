@@ -100,9 +100,9 @@ every power cut.
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.1.7 (2026-12-26)
 
-- (Timo Schneider) a command that changes a value is confirmed only once, not a second time by the next poll
+- (Timo Schneider) a command that changes a value is confirmed only once instead of twice
 
 ### 0.1.6 (2026-12-22)
 

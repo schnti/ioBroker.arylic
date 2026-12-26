@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "arylic",
-    "version": "0.1.6",
+    "version": "0.1.7",
     "news": {
+      "0.1.7": {
+        "en": "a command that changes a value is confirmed only once instead of twice",
+        "de": "Ein Befehl, der einen Wert ändert, wird nur noch einmal statt zweimal bestätigt",
+        "ru": "команда, изменяющая значение, подтверждается только один раз вместо двух",
+        "pt": "um comando que altera um valor é confirmado apenas uma vez em vez de duas",
+        "nl": "een opdracht die een waarde wijzigt, wordt nog maar één keer bevestigd in plaats van twee keer",
+        "fr": "une commande qui modifie une valeur n'est confirmée qu'une seule fois au lieu de deux",
+        "it": "un comando che modifica un valore viene confermato una sola volta invece di due",
+        "es": "un comando que cambia un valor se confirma solo una vez en lugar de dos",
+        "pl": "polecenie zmieniające wartość jest potwierdzane tylko raz zamiast dwa razy",
+        "uk": "команда, яка змінює значення, підтверджується лише один раз замість двох",
+        "zh-cn": "更改值的命令现在只确认一次，而不是两次"
+      },
       "0.1.6": {
         "en": "`info.ethernet` and `info.wifi` use the role `indicator`, so a device on only one of the two networks no longer counts as unreachable",
         "de": "`info.ethernet` und `info.wifi` haben die Rolle `indicator`, damit ein Gerät in nur einem der beiden Netze nicht mehr als nicht erreichbar gilt",
@@ -80,19 +93,6 @@
         "pl": "dźwięk (balans, korektor, wirtualny bas, crossover), ustawienia, przyciski odtwarzania, stan sieci\nstany pogrupowane w „dźwięk”, „ustawienia”, „info”; stany przestarzałe są usuwane — **zmieniono identyfikatory stanów**\nopcje wejścia i ustawienia EQ pochodzą z urządzenia\nmenedżer urządzeń: znalezione urządzenia ze statusem, szczegółami, odświeżeniem i łączem do interfejsu internetowego (admin 7.8.1 lub nowszy)\nwartości zapisane są sprawdzane: „fałszy\"`/`\"0\"` liczą się jako fałszywe, liczby są ograniczone do ich zakresu, tekst nie może zawierać `;”\nurządzenie, które przestaje odpowiadać, zostaje ponownie podłączone; zmiana adresu zostaje odebrana w ciągu 5 minut\nnazwa urządzenia pochodzi od urządzenia; szybkie naciśnięcia przycisków nie są już łączone",
         "uk": "звук (баланс, еквалайзер, віртуальний бас, кросовер), налаштування, кнопки відтворення, стан мережі\nстани, згруповані в `звук`, `налаштування`, `info`; застарілі стани видаляються — ** ідентифікатори станів зміненили**\nвибір для введення та налаштування еквалайзера надходить від пристрою\nдиспетчер пристроїв: знайдені пристрої зі статусом, деталями, оновленням і посиланням на веб-інтерфейс (admin 7.8.1 або новіше)\nЗаписані значення перевіряються: `\"false\"`/`\"0\"` вважаються false, числа обмежені своїм діапазоном, текст не повинен містити `;`\nпристрій, який перестає відповідати, знову підключається; зміна адреси приймається протягом 5 хвилин\nназва пристрою походить від пристрою; швидкі натискання кнопок більше не об'єднуються",
         "zh-cn": "声音（平衡、EQ、虚拟低音、分频器）、设置、播放按钮、网络状态\n状态分组为 “声音”、“设置”、“信息”；过期状态被移除 — **状态 ID 已更改**\n输入和 EQ 预设的选择来自设备\n设备管理器：已找到具有状态、详细信息、刷新和 Web 界面链接的设备（管理员 7.8.1 或更高版本）\n检查书面值：``false \"`/\" \"0\"`算作假，数字仅限于其范围，文本不得包含 `;\n停止应答的设备将重新连接；在 5 分钟内收到地址变更信息\n设备名称来自设备；快速按下按钮不再合并"
-      },
-      "0.0.2": {
-        "en": "published through GitHub Actions (npm trusted publishing)",
-        "de": "veröffentlicht über GitHub Actions (npm trusted publishing)",
-        "ru": "опубликовано через GitHub Actions (надежная публикация npm)",
-        "pt": "publicado no GitHub Actions (publicação confiável npm)",
-        "nl": "gepubliceerd via GitHub Actions (npm trusted publishing)",
-        "fr": "publié via GitHub Actions (npm Trusted Publishing)",
-        "it": "pubblicato tramite GitHub Actions (npm trusted publishing)",
-        "es": "publicado a través de GitHub Actions (npm trusted publishing)",
-        "pl": "opublikowane za pośrednictwem GitHub Actions (zaufane publikowanie npm)",
-        "uk": "опубліковано через дії GitHub (довірена публікація npm)",
-        "zh-cn": "通过 GitHub Actions（npm 信任发布）发布"
       }
     },
     "titleLang": {
